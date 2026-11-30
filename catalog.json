@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "kokoro-en",
@@ -18,6 +18,11 @@
     }
   ],
   "news": [
+    {
+      "date": "30 NOV 2026",
+      "title": "Push 2 Pass 0.5.5: Support, with the FAQ and tickets",
+      "body": "The question mark on the rail opens Support: answers to the questions drivers ask most, with a search box. When they do not cover it, send a ticket - you read every detail the app sends before you press Send, and My tickets shows where each one is."
+    },
     {
       "date": "22 NOV 2026",
       "title": "Push 2 Pass 0.5.4: eight more languages, one language list",
