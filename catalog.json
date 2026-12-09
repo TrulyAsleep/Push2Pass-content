@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "kokoro-en",
@@ -18,6 +18,11 @@
     }
   ],
   "news": [
+    {
+      "date": "09 DEC 2026",
+      "title": "Push 2 Pass 0.5.6: the review map, the right way round",
+      "body": "The track map on the review pane drew every circuit as its mirror image, upside down. Now each circuit is drawn the way you drive it, and everything on the map follows: your line, the reference lap, the other cars and the corner close-ups. Thanks to the driver who reported it."
+    },
     {
       "date": "30 NOV 2026",
       "title": "Push 2 Pass 0.5.5: Support, with the FAQ and tickets",
