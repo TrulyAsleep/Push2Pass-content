@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "kokoro-en",
@@ -18,6 +18,11 @@
     }
   ],
   "news": [
+    {
+      "date": "25 DEC 2026",
+      "title": "Push 2 Pass 0.6.0: a fix for voice answers that fade in",
+      "body": "After a voice command, Windows could take your open microphone for a call and turn the engineer down, so a short answer was over before you heard it. Push 2 Pass now asks Windows to leave the engineer's volume alone, in a Discord call too. If it still fades in for you, please say so on Discord."
+    },
     {
       "date": "09 DEC 2026",
       "title": "Push 2 Pass 0.5.6: the review map, the right way round",
