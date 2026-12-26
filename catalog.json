@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "id": "kokoro-en",
@@ -18,6 +18,11 @@
     }
   ],
   "news": [
+    {
+      "date": "25 DEC 2026",
+      "title": "Push 2 Pass 0.7.0: custom tracks, and mods",
+      "body": "Drive a modded track and Push 2 Pass learns it from your laps, with its own map, ERS zones, corners, tyre wear and pit stop time. When a mod changes tyre wear, the strategy follows the wear it measures, and Live Dash now draws a map of every track. If yours is not recognised, please say so on Discord."
+    },
     {
       "date": "25 DEC 2026",
       "title": "Push 2 Pass 0.6.0: a fix for voice answers that fade in",
